@@ -10,7 +10,7 @@ M.Sc. Data Science, Manipal Academy of Higher Education (2024–2026) · Previou
 
 ## Recent work
 
-**[The Faint Signal](https://faintsignal.in)**: an interactive lesson on EEG and brain-computer interfaces, built on a real recording. It includes a Cleaning Lab that benchmarks 19 artifact-removal methods (ICA, Picard, SOBI, wavelet ICA, VMD, ASR, a deep denoiser and more) on real EEG with known blinks, with each method checked against its reference Python library. It also has a PPG lab, a bring-your-own-EEG mode that runs entirely in the browser, and a daily quiz.
+**[The Faint Signal](https://faintsignal.in)**: an interactive lesson on EEG and brain-computer interfaces, built on a real recording. It includes a Cleaning Lab that benchmarks 19 artifact-removal methods (ICA, Picard, SOBI, wavelet ICA, VMD, ASR, a deep denoiser and more) on real EEG with known blinks, with each method checked against its reference Python library. It also has a PPG lab, a bring-your-own-EEG mode that runs entirely in the browser, and a daily quiz. [Project overview and benchmark results](https://github.com/Aman-Tripathi27/faint-signal)
 
 **[Chat-to-Pay](https://github.com/Aman-Tripathi27/chat-to-pay)**: turns WhatsApp and Instagram order chats into payment links for small sellers. A rule-based order reader written from scratch in TypeScript handles English, Hinglish and Hindi, matches items to the shop's catalog and drafts the reply. It runs entirely in the browser, with no server and no API key. [Live app](https://chat-to-pay.netlify.app)
 
