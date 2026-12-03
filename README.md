@@ -4,7 +4,7 @@ Machine learning engineer working on physiological signals: EEG, PPG, accelerome
 
 M.Sc. Data Science, Manipal Academy of Higher Education (2024–2026) · Previously Deep Learning Engineer Intern at Temple (Eternal) · IEEE-published
 
-[Portfolio](https://aman-tripathi27.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/aman-tripathi27/) · [Resume](https://aman-tripathi27.github.io/Portfolio/images/Resume.pdf) · [Email](mailto:amantripathi3273@gmail.com)
+[Portfolio](https://aman-tripathi27.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/aman-tripathi27/) · [Email](mailto:amantripathi3273@gmail.com)
 
 ---
 
